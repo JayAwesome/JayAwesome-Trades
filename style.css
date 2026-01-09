@@ -1,0 +1,138 @@
+:root {
+  --bg-main: #0b0e11;
+  --bg-panel: #161a1e;
+  --bg-panel-light: #1e2329;
+  --gold: #f0b90b;
+  --green: #0ecb81;
+  --red: #f6465d;
+  --text-main: #eaecef;
+  --text-muted: #848e9c;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg-main);
+  color: var(--text-main);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: #0b0e11;
+  border-bottom: 1px solid #222;
+}
+
+nav a {
+  color: var(--text-muted);
+  margin-right: 10px;
+  text-decoration: none;
+}
+
+nav a:hover { color: var(--gold); }
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.card {
+  background: var(--bg-panel);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+.chart { border-radius: 10px; overflow: hidden; }
+
+input, select, button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: var(--bg-panel-light);
+  border: 1px solid #2b3139;
+  color: white;
+  border-radius: 6px;
+}
+
+button { font-weight: bold; cursor: pointer; }
+
+.long { background: var(--green); color: black; }
+.short { background: var(--red); color: white; }
+
+.tabs {
+  display: flex;
+  gap: 5px;
+}
+
+.tabs button {
+  background: #222;
+}
+
+.tabs .active {
+  background: var(--gold);
+  color: black;
+}
+
+.orderbook div {
+  font-size: 12px;
+}
+
+.history table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.history td, .history th {
+  padding: 6px;
+  border-bottom: 1px solid #222;
+}
+
+.positions {
+  position: fixed;
+  bottom: 15px;
+  right: 15px;
+  background: var(--bg-panel);
+  padding: 15px;
+  border-radius: 10px;
+  width: 220px;
+}
+
+.wallet-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.theme-btn {
+  background: none;
+  border: none;
+  color: var(--gold);
+  cursor: pointer;
+}
+
+body.darker {
+  --bg-main: #05070a;
+  --bg-panel: #0d1117;
+  --bg-panel-light: #161b22;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
